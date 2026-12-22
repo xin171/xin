@@ -10,3 +10,5 @@ Adobe AI 编码代理技能
 关于
 逆向工程任何东西，重新想象一切。从应用行为到原生二进制文件，什么都行。Discord：
 ## https://github.com/virgiliojr94/book-to-skill
+关于
+将书籍和文档转化为结构化、按需的客服技能——随时准备学习、参考并应用AI智能体的知识。
