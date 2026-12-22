@@ -7,4 +7,6 @@
 Adobe AI 编码代理技能
 这些技能用于教导 AI 编码代理如何使用 Adobe 产品。技能是一个包含 的文件夹，代理在任务需要时加载它（agentskills.io）。这些技能被分组成插件，每个产品或作业一个，并直接从该仓库的分支安装。SKILL.mdmain
 ## https://github.com/morluto/rea
+关于
+逆向工程任何东西，重新想象一切。从应用行为到原生二进制文件，什么都行。Discord：
 ## https://github.com/virgiliojr94/book-to-skill
