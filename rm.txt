@@ -1,0 +1,4 @@
+https://github.com/hesreallyhim/awesome-claude-code
+https://github.com/adobe/skills
+https://github.com/morluto/rea
+https://github.com/virgiliojr94/book-to-skill
